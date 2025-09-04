@@ -1,0 +1,42 @@
+/* Default WhatsApp button styles */
+#wcwi-whatsapp-button {
+    color: #fff;
+    padding: 8px 12px;
+    display: inline-block;
+    margin-top: 8px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 500;
+    border: none;
+}
+.wcwi-list-product
+ {
+    /* color:#fff;
+    padding:8px 12px;
+    display:inline-block;
+    margin-top:8px;
+    border-radius:5px; */
+    margin: 5px;
+    padding: 10px 25px;
+    width: auto;
+    height: 44px;
+    border: 1px solid #64AEA8;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: center;
+    color: #ffffff;
+    text-transform: capitalize;
+    display: inline-block;
+}
+
+/* Hover effect */
+.wcwi-list-product,
+#wcwi-whatsapp-button:hover {
+    opacity: 0.9 !important;
+}
+
+
